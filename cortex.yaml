@@ -1,0 +1,21 @@
+openapi: 3.0.1
+info:
+  title: klugermil
+  description: Repository for Flask Application. Created Automatically!!
+  x-cortex-tag: klugermil
+  x-cortex-git:
+    github:
+      repository: cremerica/klugermil
+  x-cortex-owners:
+  - channel: ""
+    type: SLACK
+  - email: ""
+    type: EMAIL
+  - name: ""
+    provider: CORTEX
+    type: GROUP
+  x-cortex-service-groups:
+  - flask
+  x-cortex-custom-metadata:
+    cortex-template-version: 0.2
+    cortex-generated-timestamp: 2025-09-01T21:21:13.450917020
